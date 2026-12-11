@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm an AI Operations Engineer
 
-<!--
-**AdityaSawant24/AdityaSawant24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run AI and ML systems in production: LLM and RAG applications, ML model serving, observability and incident automation. 10+ years across production support, cloud DevOps, AIOps, MLOps and LLMOps.
 
-Here are some ideas to get you started:
+### Projects
+- **[ops-automation-scripts](https://github.com/AdityaSawant24/ops-automation-scripts)**: dependency-free Python tools for health checks, log triage, alert enrichment, and cert and disk monitoring
+- **In progress:** an AIOps alert correlation tool that groups duplicate alerts and flags anomalies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools I work with
+**AI/ML:** Azure OpenAI, Azure AI Search, LangChain, Azure ML, MLflow, Kubeflow
+**Cloud and platform:** Azure, AWS, GCP, Kubernetes (AKS/EKS/GKE), Terraform, Ansible, GitHub Actions
+**Observability:** Dynatrace, Datadog, OpenTelemetry, Prometheus, Grafana, Splunk
+**Languages:** Python, PowerShell
+
+### Currently learning
+LLM observability and evals (Langfuse, OpenTelemetry for LLMs), LLM inference serving with vLLM on Kubernetes
