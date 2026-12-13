@@ -8,10 +8,10 @@ I run AI and ML systems in production: LLM and RAG applications, ML model servin
 - **In progress:** an AIOps alert correlation tool that groups duplicate alerts and flags anomalies
 
 ### Tools I work with
-**AI/ML:** Azure OpenAI, Azure AI Search, LangChain, Azure ML, MLflow, Kubeflow
-**Cloud and platform:** Azure, AWS, GCP, Kubernetes (AKS/EKS/GKE), Terraform, Ansible, GitHub Actions
-**Observability:** Dynatrace, Datadog, OpenTelemetry, Prometheus, Grafana, Splunk
-**Languages:** Python, PowerShell
+- **AI/ML:** Azure OpenAI, Azure AI Search, LangChain, Azure ML, MLflow, Kubeflow, Ollama, Arize Phoenix
+- **Cloud and platform:** Azure, AWS, GCP, Kubernetes (AKS/EKS/GKE), Terraform, Ansible, GitHub Actions
+- **Observability:** Dynatrace, Datadog, OpenTelemetry, Prometheus, Grafana, Splunk
+- **Languages:** Python, PowerShell
 
 ### Currently learning
-LLM observability and evals (Langfuse, OpenTelemetry for LLMs), LLM inference serving with vLLM on Kubernetes
+LLM inference serving with vLLM on Kubernetes, LLM-as-judge evals, and AI cost tracking at scale
