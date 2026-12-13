@@ -3,6 +3,7 @@
 I run AI and ML systems in production: LLM and RAG applications, ML model serving, observability and incident automation. 10+ years across production support, cloud DevOps, AIOps, MLOps and LLMOps.
 
 ### Projects
+- **[llmops-runbook-assistant](https://github.com/AdityaSawant24/llmops-runbook-assistant)**: local RAG assistant with a 30-question eval set, a CI gate that blocks regressions, OpenTelemetry tracing, and latency and token tracking
 - **[ops-automation-scripts](https://github.com/AdityaSawant24/ops-automation-scripts)**: dependency-free Python tools for health checks, log triage, alert enrichment, and cert and disk monitoring
 - **In progress:** an AIOps alert correlation tool that groups duplicate alerts and flags anomalies
 
